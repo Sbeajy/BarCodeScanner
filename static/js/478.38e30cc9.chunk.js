@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkmy_app=self.webpackChunkmy_app||[]).push([[478],{478(e,t,n){var s=n(23),r=n(810),a=n(924);n.d(t,["startStatusTap",0,()=>{const e=window;e.addEventListener("statusTap",()=>{(0,s.k)(()=>{const t=document.elementFromPoint(e.innerWidth/2,e.innerHeight/2);if(!t)return;const n=(0,r.a)(t);n&&new Promise(e=>(0,a.c)(n,e)).then(()=>{(0,s.w)(async()=>{n.style.setProperty("--overflow","hidden"),await(0,r.s)(n,300),n.style.removeProperty("--overflow")})})})})}])}}]);
+//# sourceMappingURL=478.38e30cc9.chunk.js.map
