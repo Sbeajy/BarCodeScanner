@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/BarCodeScanner/static/css/main.dc4d6ff2.css",
-    "main.js": "/BarCodeScanner/static/js/main.0edf9296.js",
+    "main.css": "/BarCodeScanner/static/css/main.d896dbb0.css",
+    "main.js": "/BarCodeScanner/static/js/main.0fe2dc58.js",
     "static/js/388.cbc0fe70.chunk.js": "/BarCodeScanner/static/js/388.cbc0fe70.chunk.js",
     "static/js/876.c1240b68.chunk.js": "/BarCodeScanner/static/js/876.c1240b68.chunk.js",
     "static/js/893.e6cd7822.chunk.js": "/BarCodeScanner/static/js/893.e6cd7822.chunk.js",
@@ -13,8 +13,8 @@
     "static/js/587.aaa23568.chunk.js": "/BarCodeScanner/static/js/587.aaa23568.chunk.js",
     "static/media/logo.svg": "/BarCodeScanner/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
     "index.html": "/BarCodeScanner/index.html",
-    "main.dc4d6ff2.css.map": "/BarCodeScanner/static/css/main.dc4d6ff2.css.map",
-    "main.0edf9296.js.map": "/BarCodeScanner/static/js/main.0edf9296.js.map",
+    "main.d896dbb0.css.map": "/BarCodeScanner/static/css/main.d896dbb0.css.map",
+    "main.0fe2dc58.js.map": "/BarCodeScanner/static/js/main.0fe2dc58.js.map",
     "388.cbc0fe70.chunk.js.map": "/BarCodeScanner/static/js/388.cbc0fe70.chunk.js.map",
     "876.c1240b68.chunk.js.map": "/BarCodeScanner/static/js/876.c1240b68.chunk.js.map",
     "893.e6cd7822.chunk.js.map": "/BarCodeScanner/static/js/893.e6cd7822.chunk.js.map",
@@ -26,7 +26,7 @@
     "587.aaa23568.chunk.js.map": "/BarCodeScanner/static/js/587.aaa23568.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.dc4d6ff2.css",
-    "static/js/main.0edf9296.js"
+    "static/css/main.d896dbb0.css",
+    "static/js/main.0fe2dc58.js"
   ]
 }
